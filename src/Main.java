@@ -23,7 +23,7 @@ public class Main {
 
             System.out.println(triangle);
         }catch (IlegalTriangleExcepcion e){
-            System.out.println("Infringiste las reglas del triangulo\n la suma de 2 lados no debe ser mayor a el otro lado");
+            System.out.println("Infringiste las reglas del triangulo\n la suma de 2 lados  debe ser mayor a el otro lado");
         }
 
 
